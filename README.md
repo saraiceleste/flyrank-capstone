@@ -10,3 +10,9 @@
 ```bash
 git clone <YOUR_REPO_URL>
 cd flyrank-capstone
+```
+
+## Status
+- **Phase:** Bootstrap — repository, docs, and tooling conventions are in place.
+- **App:** No application scaffold yet (`package.json`, `src/`, dev scripts coming next).
+- **Next:** Initialize the React + Tailwind project and document install/run commands here.
