@@ -1,0 +1,40 @@
+{
+  "name": "flyrank_capstone",
+  "version": "1.0.0",
+  "description": "> Capstone project for the Frontend AI Engineering program at FlyRank — AI-driven workflow (Claude Code / Cursor), Git, and development best practices.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/config-form.test.js",
+    "test": "node src/config-form.test.js",
+    "test:ui": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saraiceleste/flyrank-capstone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/saraiceleste/flyrank-capstone/issues"
+  },
+  "homepage": "https://github.com/saraiceleste/flyrank-capstone#readme",
+  "devDependencies": {
+    "@testing-library/jest-dom": "^7.0.0",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.3",
+    "jsdom": "^29.1.1",
+    "vitest": "^4.1.10"
+  },
+  "vitest": {
+    "globals": true,
+    "environment": "jsdom",
+    "include": [
+      "src/**/*.test.jsx"
+    ],
+    "exclude": [
+      "src/config-form.test.js"
+    ]
+  }
+}
